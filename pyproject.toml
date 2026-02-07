@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp-commit-story"
+name = "iflow-mcp_wiggitywhitney-mcp-commit-story"
 version = "0.1.0"
 description = "A Model Context Protocol (MCP) server for engineering commit story journal entries."
 authors = [
@@ -47,4 +47,4 @@ dev = [
 ]
 
 [project.scripts]
-mcp-commit-story-setup = "mcp_commit_story.cli:main" 
+mcp-commit-story = "mcp_commit_story.__main__:main"

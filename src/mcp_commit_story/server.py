@@ -242,7 +242,7 @@ def create_mcp_server(config_path: str = None) -> FastMCP:
     
     # Create server instance
     try:
-        server = FastMCP(app_name, version=version)
+        server = FastMCP(app_name)
         register_tools(server)
         
         # Attach config and telemetry status to server for runtime use
@@ -396,6 +396,3 @@ async def handle_journal_capture_context_mcp(request: CaptureContextRequest) -> 
 
 # Create alias for test compatibility
 handle_add_reflection = handle_journal_add_reflection
-
-
-
